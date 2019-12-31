@@ -7,6 +7,10 @@ column name | data type | details
 `first_name` | string | not null
 `last_name` |string | not null
 `email` | string | not null, indexed, unique
+`pronouns` | string
+`role` | string
+`department` | string
+`description` | text
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
 `created_at` | datetime | not null
