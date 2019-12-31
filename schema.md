@@ -38,6 +38,7 @@ column name | data type | details
 
 + `user_id` references `users`
 + `project_id` references `projects`
++ index on [:user_id, :project_id], unique: true
 
 ## `project_favorites`
 column name | data type | details
@@ -50,6 +51,7 @@ column name | data type | details
 
 + `user_id` references `users`
 + `project_id` references `projects`
++ index on [:project_id, :user_id], unique: true
 
 ## `tasks`
 column name | data type | details
@@ -64,7 +66,7 @@ column name | data type | details
 `updated_at` | datetime | not null
 
 + `assignee_id` references `users`
-+ `section_id` references `sections`
++ `section_id` references `project_sections`
 
 ## `project_sections`
 column name | data type | details
@@ -81,17 +83,31 @@ column name | data type | details
 column name | data type | details
 :--- | :---: | :---
 `id` | integer | not null, primary key
-`project_id` | integer | not null, indexed, foreign_key
+`section_id` | integer | not null, indexed, foreign_key
 `description` | text
 `completion_status` | boolean | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-+ `project_id` references `projects`
++ `project_id` references `project_sections`
 
 ## `teams`
 column name | data type | details
 :--- | :---: | :---
 `id` | integer | not null, primary key
+`description` | text
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+
+## `team_memberships`
+column name | data type | details
+:--- | :---: | :---
+`id` | integer | not null, primary key
+`team_id` | integer| not null, indexed, foreign key
+`user_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
++ `team_id` references `teams`
++ `user_id` references `users`
++ index on [:team_id, :user_id], unique: true
