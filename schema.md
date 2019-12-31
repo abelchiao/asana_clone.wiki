@@ -38,7 +38,7 @@ column name | data type | details
 
 + `user_id` references `users`
 + `project_id` references `projects`
-+ index on [:user_id, :project_id], unique: true
++ index on `[:user_id, :project_id], unique: true`
 
 ## `project_favorites`
 column name | data type | details
@@ -51,7 +51,7 @@ column name | data type | details
 
 + `user_id` references `users`
 + `project_id` references `projects`
-+ index on [:project_id, :user_id], unique: true
++ index on `[:project_id, :user_id], unique: true`
 
 ## `tasks`
 column name | data type | details
@@ -110,4 +110,4 @@ column name | data type | details
 
 + `team_id` references `teams`
 + `user_id` references `users`
-+ index on [:team_id, :user_id], unique: true
++ index on `[:team_id, :user_id], unique: true`
