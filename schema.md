@@ -83,13 +83,24 @@ column name | data type | details
 column name | data type | details
 :--- | :---: | :---
 `id` | integer | not null, primary key
-`section_id` | integer | not null, indexed, foreign_key
+`section_id` | integer | not null, indexed, foreign key
 `description` | text
 `completion_status` | boolean | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
 + `project_id` references `project_sections`
+
+## `comments`
+column name | data type | details
+:--- | :---: | :---
+`id` | integer | not null, primary key
+`author_id` | integer | not null, indexed, foreign key
+`description` | text | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+`author_id` references `users`
 
 ## `teams`
 column name | data type | details
