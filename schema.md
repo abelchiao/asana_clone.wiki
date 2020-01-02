@@ -110,6 +110,7 @@ column name | data type | details
 column name | data type | details
 :--- | :---: | :---
 `id` | integer | not null, primary key
+`name` | string | not null, indexed, unique
 `description` | text
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
