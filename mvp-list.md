@@ -9,7 +9,7 @@ Asana Clone, an Asana clone, is a project management toolset that allows teams t
   + Users can use a demo login to try the site
   + Users can't navigate away from home/login/signup pages without logging in
 
-### 3. Projects (01/13/2020, 2 days)
+### 3. Projects (01/12/2020, 2 days)
   + Logged in users can create projects
   + Logged in users can view a list of projects
   + Logged in users can see details of selected projects
@@ -17,20 +17,20 @@ Asana Clone, an Asana clone, is a project management toolset that allows teams t
   + Logged in users can delete projects they own
   + Logged in users can add projects as favorites
 
-### 4. Tasks (01/15/20, 2 days)
+### 4. Tasks (01/14/20, 2 days)
   + Logged in users can create tasks
   + Logged in users can assign task details (deadlines, associated projects, add description, assign to team members)
   + Logged in users can declare tasks complete
   + Logged in users can delete tasks
 
-### 5. Teams (01/16/20, 1 day)
+### 5. Teams (01/15/20, 1 day)
   + Users can create teams
   + Users can delete teams
   + Users can view a list of teams they are associated with
   + Users can add other users to teams
   + Users can view details of teams they are associated with
 
-### 6. Profile for each user (01/17/20, 1 day)
+### 6. Profile for each user (01/16/20, 1 day)
   + Users can view their profile details
   + Users can modify their account details
 
