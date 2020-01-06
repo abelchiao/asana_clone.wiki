@@ -21,12 +21,12 @@ The following routes, defined in `App`, will render components to the right of t
     + `FavoriteProjectIndexItem`
   + `RecentProjectIndex`
     + `RecentProjectIndexItem`
-+ `/my_tasks`
++ `/myTasks`
   + `MyTaskIndex`
     + `MyTaskIndexItem`
 + `/projects/:projectId/list`
   + `ProjectSectionIndex`
     + `ProjectSectionIndexItem`
       +  `SectionTaskItem`
-+ `/tasks/:task_id/edit`
++ `/tasks/:taskId/edit`
   + `TaskDetailForm`
