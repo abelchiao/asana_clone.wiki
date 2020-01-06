@@ -27,7 +27,7 @@
         id: 1,
         name: "Design docs",
         sections: [1, 2, 3],
-        tasks: [1, 2, 3, 4]
+        taskIds: [1, 2, 3, 4]
       },
       2: {
         id: 2,
