@@ -32,3 +32,11 @@
 + `PATCH /api/projects/:project_id/sections/:section_id` - edit a project section
 
 ### `tasks`
++ `POST /api/tasks` - create a new task
++ `DELETE /api/tasks/:task_id` - delete task
++ `PATCH /api/tasks/:task_id` - edit task
+
+### `subtasks`
++ `POST /api/tasks/:task_id/subtasks` - create new subtask under a task
++ `DELETE /api/tasks/:task_id/subtasks/:subtask_id` - delete subtask
++ `PATCH /api/tasks/:task_id/subtasks/:subtask_id` - edit subtask
