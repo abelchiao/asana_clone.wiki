@@ -7,7 +7,7 @@ Asana Clone, an Asana clone, is a project management toolset that allows teams t
 ### 2. New account creation, login, and guest/demo login (01/09/2020, 2 days)
   * Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't navigate away from home/login/signup pages without logging in
+  + Users can't navigate away from root/login/signup pages without logging in
 
 ### 3. Projects (01/12/2020, 2 days)
   + Logged in users can create projects
