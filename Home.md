@@ -2,7 +2,7 @@ Welcome to the Not-sana wiki!
 
 # Asana Clone Design Documents
 
-[Asana Clone Live]()
+[Asana Clone Live](https://notsana.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
